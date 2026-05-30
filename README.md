@@ -1,8 +1,9 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Farid%20Igouti&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20AI%20Developer%20%E2%80%94%20NLP%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Multi-Agents&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Farid%20Igouti&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20AI%20Developer%20%E2%80%94%20NLP%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Fine-Tuning&descAlignY=58&descSize=18" />
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faridigouti/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/Farid59)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridigouti@gmail.com)
 ![Location](https://img.shields.io/badge/Lille%20%2F%20Casablanca-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-00B37E?style=for-the-badge&logoColor=white)
@@ -13,11 +14,41 @@
 
 ```yaml
 role        : Full-Stack AI Developer
-focus       : NLP · LLMs · RAG Systems · Multi-Agent Architectures
+focus       : NLP · LLMs · RAG Systems · Multi-Agent Architectures · Fine-Tuning
 approach    : De l'ingestion de données jusqu'au déploiement en production
 languages   : Python, TypeScript, French, English, Darija
 location    : Lille, France / Casablanca, Maroc
 available   : Freelance & CDI — remote or hybrid
+```
+
+---
+
+## Modèle publié
+
+<div align="center">
+
+### [Farid59/nllb-darija-fr_eng](https://huggingface.co/Farid59/nllb-darija-fr_eng)
+
+</div>
+
+Fine-tuning de **Meta NLLB-200 600M** (LoRA) pour la traduction trilingue **Darija ↔ Français ↔ Anglais**.
+
+| | Score BLEU |
+|---|---|
+| Modèle de base (nllb-200-distilled-600M) | 8.19 |
+| **Fine-tuned** | **18.9** |
+
+**+130% de performance** sur un dialecte sous-représenté dans les LLMs.  
+Pipeline MLOps complet : GitHub Actions CI/CD avec validation automatique avant déploiement.
+
+```python
+from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
+
+model = AutoModelForSeq2SeqLM.from_pretrained("Farid59/nllb-darija-fr_eng")
+tokenizer = AutoTokenizer.from_pretrained("Farid59/nllb-darija-fr_eng")
+translator = pipeline("translation", model=model, tokenizer=tokenizer)
+
+translator("Bonjour, comment ça va ?", src_lang="fra_Latn", tgt_lang="ary_Arab")
 ```
 
 ---
@@ -32,6 +63,7 @@ available   : Freelance & CDI — remote or hybrid
 ![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=flat-square&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat-square&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 **Backend & Data**
 
