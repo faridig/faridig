@@ -1,30 +1,55 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Farid%20Igouti&fontSize=52&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20AI%20Developer%20%E2%80%94%20NLP%20%C2%B7%20LLMs%20%C2%B7%20RAG%20%C2%B7%20Multi-Agents&descAlignY=58&descSize=18" />
+
 <div align="center">
 
-# Farid Igouti
-
-**Développeur IA Full-Stack · NLP · LLMs · RAG · Multi-Agents**
-
-📍 Lille, France / Casablanca, Maroc &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/faridigouti/) &nbsp;|&nbsp; 📧 faridigouti@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faridigouti/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridigouti@gmail.com)
+![Location](https://img.shields.io/badge/Lille%20%2F%20Casablanca-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-00B37E?style=for-the-badge&logoColor=white)
 
 </div>
 
 ---
 
-## À propos
-
-Je construis des **applications IA de bout en bout** : de l'ingestion de données à l'interface utilisateur, en passant par les pipelines RAG, les agents LLM et le déploiement.
-
-Mes projets couvrent le NLP en français/darija, le sourcing RH, la recherche documentaire et l'analyse de données e-commerce.
+```yaml
+role        : Full-Stack AI Developer
+focus       : NLP · LLMs · RAG Systems · Multi-Agent Architectures
+approach    : De l'ingestion de données jusqu'au déploiement en production
+languages   : Python, TypeScript, French, English, Darija
+location    : Lille, France / Casablanca, Maroc
+available   : Freelance & CDI — remote or hybrid
+```
 
 ---
 
 ## Stack
 
-**IA / LLM** &nbsp; Python · LangChain · LlamaIndex · LangGraph · CrewAI · OpenAI · Chainlit  
-**Backend** &nbsp; FastAPI · Docker · PostgreSQL · DuckDB  
-**Vector DB** &nbsp; Qdrant · MinIO  
-**Frontend** &nbsp; React · Next.js · Streamlit  
-**Scraping** &nbsp; Crawl4AI · Playwright  
+**LLM & Agents**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6929C4?style=flat-square&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=flat-square&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat-square&logoColor=white)
+
+**Backend & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-FF4B5C?style=flat-square&logoColor=white)
+
+**Frontend & Infra**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 
 ---
 
@@ -32,17 +57,37 @@ Mes projets couvrent le NLP en français/darija, le sourcing RH, la recherche do
 
 | Projet | Description | Stack |
 |--------|-------------|-------|
-| [accro-sentiment](https://github.com/faridig/accro-sentiment) | Analyse de sentiments AI-native sur avis e-commerce | Crawl4AI · GPT-4o-mini · FastAPI · Streamlit |
-| [cv-sourcing-ai](https://github.com/faridig/cv-sourcing-ai) | Moteur de sourcing RH avec recherche vectorielle | FastAPI · React · Qdrant · MinIO |
-| [theses-deepinsight-rag](https://github.com/faridig/theses-deepinsight-rag) | Chatbot RAG sur le corpus national des thèses | Chainlit · LLM · Vector Search · Docker |
-| [jumia-oral](https://github.com/faridig/jumia-oral) | Assistant notebook Jumia.ma avec support Darija | LlamaIndex · Qdrant · WhatsApp · FastAPI |
-| [chat_emploi](https://github.com/faridig/chat_emploi) | Agent IA de carrière multi-agents | LangGraph · CrewAI · API France Travail |
-| [trad_eng_fr](https://github.com/faridig/trad_eng_fr) | Traduction EN↔FR avec synthèse vocale | OpenAI · Whisper · TTS |
+| [accro-sentiment](https://github.com/faridig/accro-sentiment) | Scraping AI-native + analyse de sentiments sur avis e-commerce | Crawl4AI · GPT-4o-mini · Streamlit |
+| [theses-deepinsight-rag](https://github.com/faridig/theses-deepinsight-rag) | RAG hybride sur corpus national de thèses — BM25 + vector + Cohere Rerank | Chainlit · Qdrant · Arize Phoenix |
+| [graph-rag-rd](https://github.com/faridig/graph-rag-rd) | Graph RAG sur base de connaissances R&D — zéro hallucination, sources citées | Neo4j · Claude · OpenAI |
+| [cv-sourcing-ai](https://github.com/faridig/cv-sourcing-ai) | Moteur de sourcing RH avec recherche vectorielle — full-stack | FastAPI · React · Qdrant · MinIO |
+| [stt-reunion](https://github.com/faridig/stt-reunion) | Transcription de réunions — WhisperX large-v3, diarisation, Cloud Run GPU | GCP · pyannote · FastAPI |
+| [voixtech-stt](https://github.com/faridig/voixtech-stt) | STT industriel push-to-talk — débruitage + structuration Claude, validation humaine | Electron · faster-whisper · RunPod |
+
+---
+
+## Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=faridig&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faridig&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=faridig&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
 
 ---
 
 <div align="center">
 
-*Disponible pour des missions freelance ou un poste en Développement IA*
+*Disponible pour missions freelance ou poste CDI — Développement IA*<br/>
+**Lille · Casablanca · Remote**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
 
 </div>
